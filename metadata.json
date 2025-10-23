@@ -1,0 +1,5 @@
+{
+  "name": "Japanese Word Race",
+  "description": "A mini-game to learn Japanese vocabulary. Read the meaning of a word in Vietnamese and choose the correct Japanese translation from four options. If you choose correctly, you advance to the next question. If you're wrong, try again!",
+  "requestFramePermissions": []
+}
